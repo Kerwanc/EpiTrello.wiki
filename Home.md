@@ -1,1 +1,1 @@
-Welcome to the EpiTrello wiki!
+EpiTrello wiki
