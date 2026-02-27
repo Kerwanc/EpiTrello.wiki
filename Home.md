@@ -3,6 +3,6 @@ This wiki provides a User Journey document and some more code specific documenta
 
 ### User Documentation
 
-[](https://github.com/Area-dreamteam/Area/wiki#user-documentation)
+[User Journey.pdf](https://github.com/user-attachments/files/25590281/User.Journey.pdf)
 
--   **[User Journey Guide (PDF)](https://github.com/Area-dreamteam/Area/wiki/User-journey_AREA.pdf)** - Complete guide for users on how to use the EpiTrello platform, from registration to creating and managing boards.
+-   **[User Journey Guide (PDF)](https://github.com/user-attachments/files/25590281/User.Journey.pdf)** - Complete guide for users on how to use the EpiTrello platform, from registration to creating and managing boards.
